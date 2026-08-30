@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vagas Locais - Trabalhe Conosco</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; }
+        .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0px 0px 10px rgba(0,0,0,0.1); max-width: 500px; }
+        input, textarea, button { width: 100%; margin-top: 5px; margin-bottom: 15px; padding: 10px; box-sizing: border-box; }
+        button { background-color: #28a745; color: white; border: none; cursor: pointer; font-weight: bold; border-radius: 4px; }
+        button:hover { background-color: #218838; }
+        .lgpd-box { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 15px; }
+        .lgpd-box input { width: auto; margin-top: 3px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Vaga: Atendente de Loja</h2>
+        <p>Preencha seus dados abaixo para se candidatar à vaga na sua região.</p>
+
+        <form action="receber-curriculo" method="POST">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required placeholder="seuemail@exemplo.com">
+
+            <label for="experiencia">Resumo da Experiência:</label>
+            <textarea id="experiencia" name="experiencia" rows="4" placeholder="Descreva brevemente sua experiência"></textarea>
+
+            <div class="lgpd-box">
+                <input type="checkbox" id="lgpd" name="lgpd" required>
+                <label for="lgpd">Concordo com os termos de privacidade (LGPD).</label>
+            </div>
+
+            <button type="submit">Enviar Candidatura</button>
+        </form>
+    </div>
+</body>
+</html>
